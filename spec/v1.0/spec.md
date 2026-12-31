@@ -9,7 +9,7 @@ Governance of Delegated Authority Report v1.0
 **Ratified Versions:**
 
 * v1.0: DIF Steering Committee Approval, 9 December 2026
-* [v1.0-rc1](./v1.0-rc1/): Working Group consensus, 17 November 2026
+* [v1.0-rc1](../v1.0-rc1/): Working Group consensus, 17 November 2026
 
 Editors:
 
@@ -34,9 +34,9 @@ This report examines the governance of delegated authority in systems where auto
 
 ### Related Specifications
 
-- [Problem Space Report](https://identity.foundation/delegated-authority-report/)
-- [Specification Evaluations](https://identity.foundation/delegated-authority-evaluations)
-- [Threat Model](https://identity.foundation/delegated-authority-threat-model/)
+- [Problem Space Report](https://identity.foundation/delegated-authority-report/v1.0/)
+- [Specification Evaluations](https://identity.foundation/delegated-authority-evaluations/v1.0/)
+- [Threat Model](https://identity.foundation/delegated-authority-threat-model/v1.0/)
 - Governance Considerations (You are here)
 - [Agentic-Delegation User-Story Walk-through](https://www.youtube.com/watch?v=u-uWl_s0PPM)
 
