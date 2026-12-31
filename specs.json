@@ -16,6 +16,21 @@
       "katex": true
     },
     {
+      "title": "Governance of Delegated Authority Report v1.0",
+      "spec_directory": "./spec/v1.0/",
+      "output_path": "./build/v1.0/",
+      "logo": "../logo.svg",
+      "logo_link": "https://identity.foundation/working-groups/trusted-agents.html",
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "governance-of-delegated-authority-report",
+        "branch": "main",
+        "path": "spec/v1.0"
+      },
+      "katex": true
+    },
+    {
       "title": "Governance of Delegated Authority Report v1.0-rc1",
       "spec_directory": "./spec/v1.0-rc1/",
       "output_path": "./build/v1.0-rc1/",
